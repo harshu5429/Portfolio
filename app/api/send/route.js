@@ -1,7 +1,7 @@
 import { EmailTemplate, EmailTemplate2 } from '../../../components/email-template.jsx';
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const resend = new Resend(process.env.RESEND_API_KEY || 're_placeholder');
 
 export async function POST(req) {
     const json = await req.json();
